@@ -60,8 +60,8 @@ Generative models as learned priors for image reconstruction, covering unsupervi
 
 #### 8. [Lab session: iterative CT reconstruction](https://gitlab.com/abousse/tps_python/-/raw/main/tp_tdm_python/tp_tdm_python_2027.pdf)
 
-**Language:** French
+**Language:** English
 
 #### 9. [Lab session: iterative PET reconstruction](https://gitlab.com/abousse/tps_python/-/raw/main/tp_tep_python/tp_tep_python_2027.pdf)
 
-**Language:** French
+**Language:** English
