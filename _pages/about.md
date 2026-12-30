@@ -6,7 +6,7 @@ subtitle: Researcher, LaTIM, Inserm UMR 1101, University of Western Brittany, Br
 
 profile:
   align: right
-  image: alex.jpg
+  image: IBRBS.jpg
   image_circular: false # crops the image to make it circular
   more_info: 
     <p>LaTIM, UMR 1101, Team ACTION</p>
